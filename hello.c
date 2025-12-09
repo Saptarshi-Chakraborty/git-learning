@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main()
 {
-    printf("Hello Xplorica!");
+    printf("Welcome to Xplorica!");
     return 0;
 }
